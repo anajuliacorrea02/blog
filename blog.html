@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog Tech</title>
+    <style>
+        /* VARIÁVEIS DE COR (Tema Claro Padrão) */
+        :root {
+            --bg-principal: #f4f4f4;
+            --bg-post: #ffffff;
+            --texto-principal: #333333;
+            --texto-secundario: #777777;
+            --cor-destaque: #003366;      
+            --bg-header: #003366;         
+            --texto-header: #ffffff;
+            --bg-botao: #333333;
+            --texto-botao: #ffffff;
+            --bg-newsletter: #e9ecef;
+        }
+
+        /* VARIÁVEIS DE COR (Tema Escuro) */
+        [data-tema="dark"] {
+            --bg-principal: #121212;
+            --bg-post: #1e1e1e;
+            --texto-principal: #f4f4f4;
+            --texto-secundario: #aaaaaa;
+            --cor-destaque: #4da6ff;      
+            --bg-header: #1a1a1a;
+            --texto-header: #4da6ff;
+            --bg-botao: #ffffff;
+            --texto-botao: #121212;
+            --bg-newsletter: #252525;
+        }
+
+        /* ESTILO DO SITE */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-principal);
+            color: var(--texto-principal);
+            margin: 0;
+            padding: 0;
+            transition: background-color 0.3s, color 0.3s;
+            font-size: 16px; 
+        }
+
+        /* TOPO DO SITE E MENU */
+        header {
+            background-color: var(--bg-header);
+            color: var(--texto-header);
+            padding: 25px 20px;
+            text-align: center;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        header h1 { margin: 0 0 10px 0; }
+        header p { margin: 0 0 20px 0; font-style: italic; }
+
+        nav a {
+            color: var(--texto-header);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 0.95em;
+        }
+        nav a:hover { text-decoration: underline; }
+
+        /* CONTEÚDO DO SITE */
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* CAIXA DE CADA POST */
+        .post {
+            background-color: var(--bg-post);
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            transition: background-color 0.3s;
+        }
+
+        .post h2 {
+            margin-top: 0;
+            color: var(--cor-destaque);
+            font-size: 1.6em; 
+        }
+
+        .post-meta {
+            font-size: 0.85em;
+            color: var(--texto-secundario);
+            margin-bottom: 15px;
+        }
+
+        .post p {
+            font-size: 1em;
+            line-height: 1.6;
+        }
+
+        /* SEÇÃO DE NEWSLETTER */
+        .newsletter {
+            background-color: var(--bg-newsletter);
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .newsletter h3 { margin-top: 0; color: var(--cor-destaque); }
+        .newsletter input[type="email"] {
+            padding: 10px;
+            width: 60%;
+            max-width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            margin-right: 10px;
+        }
+        .newsletter button {
+            padding: 10px 20px;
+            background-color: var(--cor-destaque);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        /* RODAPÉ */
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: var(--texto-secundario);
+            font-size: 0.9em;
+            border-top: 1px solid rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+        .redes-sociais a {
+            color: var(--cor-destaque);
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        /* PAINEL DE BOTÕES FLUTUANTES */
+        .painel-acessibilidade {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            flex-direction: column; 
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .btn-flutuante {
+            background-color: var(--bg-botao);
+            color: var(--texto-botao);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2em;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+        .btn-flutuante:hover { transform: scale(1.1); }
+    </style>
+</head>
+<body>
+
+    <!-- TOPO E MENU -->
+    <header>
+        <h1>Meu Blog Tech</h1>
+        <p>Novidades sobre tecnologia, programação e carreira digital</p>
+        <nav>
+          
+        </nav>
+    </header>
+
+    <!-- ÁREA DOS TEXTOS -->
+    <div class="container">
+
+        <!-- Post 1 -->
+        <article class="post">
+            <h2>Como a Inteligência Artificial funciona?</h2>
+            
+            <p>A inteligência artificial (IA) está mudando a forma como interagimos com as máquinas. Por trás de sistemas como robôs de conversação e geradores de imagens, existem redes neurais complexas que aprendem através de milhares de exemplos de dados. Ela ajuda a automatizar tarefas repetitivas, otimiza processos industriais e altera a escrita de novos softwares.</p>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post">
+            <h2>Dicas essenciais para aprender programação</h2>
+            
+            <p>Para quem está começando a programar hoje, a consistência é muito mais importante do que estudar horas seguidas em um único dia. O segredo é a prática contínua. Escolha uma tecnologia de entrada amigável, como HTML/CSS para desenvolvimento visual ou Python para lógica pura, e monte pequenos projetos para o seu portfólio.</p>
+        </article>
+
+        
+           
+            </form>
+        </section>
+
+    </div>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="redes-sociais">
+            
+        </div>
+        <p style="margin-top: 15px;">&copy; 2026 Meu Blog Tech. Criado para compartilhar conhecimento.</p>
+    </footer>
+
+    <!-- GRUPO DE BOTÕES FLUTUANTES -->
+    <div class="painel-acessibilidade">
+        <button class="btn-flutuante" id="btnAumentar" title="Aumentar letra">A+</button>
+        <button class="btn-flutuante" id="btnDiminuir" title="Diminuir letra">A-</button>
+        <button class="btn-flutuante" id="toggleTema" title="Mudar tema">🌓</button>
+    </div>
+
+    <!-- PROGRAMAÇÃO DOS BOTÕES (AQUI ESTÁ A CORREÇÃO DE ERRO) -->
+    <script>
+        // 1. Lógica do Tema Escuro
+        var botaoTema = document.getElementById("toggleTema");
+        if (botaoTema) {
+            botaoTema.onclick = function() {
+                if (document.body.hasAttribute("data-tema")) {
+                    document.body.removeAttribute("data-tema");
+                } else {
+                    document.body.setAttribute("data-tema", "dark");
+                }
+            };
+        }
+
+        // 2. Lógica do Tamanho da Letra
+        var tamanhoAtual = 16; 
+        var btnAumentar = document.getElementById("btnAumentar");
+        var btnDiminuir = document.getElementById("btnDiminuir");
+
+        if (btnAumentar) {
+            btnAumentar.onclick = function() {
+                if (tamanhoAtual < 26) { 
+                    tamanhoAtual += 2;
+                    document.body.style.fontSize = tamanhoAtual + "px";
+                }
+            };
+        }
+
+        if (btnDiminuir) {
+            btnDiminuir.onclick = function() {
+                if (tamanhoAtual > 12) { 
+                    tamanhoAtual -= 2;
+                    document.body.style.fontSize = tamanhoAtual + "px";
+                }
+            };
+        }
+    </script>
+
+</body>
+</html>
+
